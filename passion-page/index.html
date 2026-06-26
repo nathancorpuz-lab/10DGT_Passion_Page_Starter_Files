@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- ✏️ CHANGE THIS: Update the title to match your passion topic -->
+    <title>Golden State Warriors</title>
+</head>
+
+<body>
+
+    <!-- =====================================================================
+         HERO SECTION
+         This is the big banner at the top of your page.
+         ✏️ CHANGE: Replace the text between the tags with your page title.
+         ✏️ CHANGE: You can also swap the background image in style.css.
+         ===================================================================== -->
+    <section class="hero">
+        <div class="hero-text">Golden State Warriors</div>
+    </section>
+
+
+    <!-- =====================================================================
+         INTRO SECTION
+         A short paragraph introducing your topic to your audience.
+         ✏️ CHANGE: Replace ALL the placeholder text below with your own words.
+         ===================================================================== -->
+    <section class="intro">
+        <h2>Welcome to my page about the Golden State Warriors</h2>
+        <p>
+            The Golden State Warriors is the best team in the NBA. They have won 7 NBA Championships and have legenday players like Steph Curry, Rick Barry & Kevin Durant Their team was founded in 1946 and are good contenders every year
+        </p>
+    </section>
+
+
+    <!-- =====================================================================
+         MAIN CONTENT SECTION
+         Three cards with images and captions about your topic.
+         ✏️ CHANGE: Replace the placeholder images with your own (put them in the images/ folder).
+         ✏️ CHANGE: Replace the alt text and captions with something meaningful.
+         ===================================================================== -->
+    <section class="topic">
+        <div class="topic-title">
+            <h1>About My Topic</h1>
+        </div>
+
+        <div class="topic-content">
+
+            <!-- Card 1 -->
+            <div class="topic-card">
+                <img src="images/wilt chamberlain.jpg" alt="Wilt Chamberlain holding up a sign that says 100">
+                <h2 class="topic-card-text">Wilt Chamberlain's 100-Point Game (1962)</h2>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="topic-card">
+                <img src="images/warrior-wins.jpg" alt="The Warriors team winnng 73 games">
+                <h2 class="topic-card-text">Setting the 73-Win Record (2016)</h2>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="topic-card">
+                <img src="images/warriors-championships.jpg" alt="Golden State Warriors holding up their championship">
+                <h2 class="topic-card-text">Four Championships in Eight Years</h2>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         HIDDEN "DID YOU KNOW?" SECTION — JAVASCRIPT REVEAL
+         This section is hidden when the page loads.
+         When the user clicks the button, JavaScript shows the hidden content.
+         ✏️ CHANGE: Replace the fact text with an interesting fact about your topic.
+         ✏️ DO NOT DELETE: Keep the id="hidden-fact" and id="reveal-btn" as they are —
+             the JavaScript below needs these exact names to work.
+         ===================================================================== -->
+    <section class="fact-section">
+        <div class="topic-title">
+            <h1>Did You Know?</h1>
+        </div>
+
+        <div class="fact-container">
+            <button id="reveal-btn" onclick="revealFact()">Click to reveal a fact!</button>
+
+            <!-- This div is hidden until the button is clicked -->
+            <div id="hidden-fact" class="hidden">
+                <p>
+                    The Golden State Warriors was founded in 1946 and was originally known as Philadelphia Warriors. They also won the very first Basketball Association of America (BAA) championship.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =====================================================================
+         FOOTER
+         ✏️ CHANGE: Replace "Student Name" with your actual name.
+         ✏️ CHANGE: Update the year if needed.
+         ===================================================================== -->
+    <footer class="footer">
+        <p>&copy; 2026 My Passion Page — By Nathan</p>
+    </footer>
+
+
+    <!-- =====================================================================
+         JAVASCRIPT
+         This script makes the hidden fact section appear when the button is clicked.
+         ⚠️  DO NOT EDIT this section unless you know what you are doing.
+         ===================================================================== -->
+    <script>
+        function revealFact() {
+            // Find the hidden section and the button
+            var fact = document.getElementById("hidden-fact");
+            var btn = document.getElementById("reveal-btn");
+
+            // Show the hidden section
+            fact.classList.remove("hidden");
+            fact.classList.add("visible");
+
+            // Change the button text so the user knows it worked
+            btn.textContent = "There it is!";
+            btn.disabled = true;
+        }
+    </script>
+
+</body>
+</html>
